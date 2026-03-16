@@ -1,0 +1,237 @@
+/* ================= VARIABLES ================= */
+/* ================= MIXINS ================= */
+/* ================= GLOBAL ================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+  text-decoration: none;
+  list-style: none;
+}
+
+body {
+  background: #FEFCF7;
+  color: #333D4B;
+}
+
+.container {
+  width: 1280px;
+  margin: auto;
+}
+
+/* ================= HEADER ================= */
+.header {
+  padding: 40px 0;
+}
+.header__inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.header .nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+  list-style: none;
+  font-size: 12px;
+  letter-spacing: 1px;
+}
+
+/* ================= HERO ================= */
+.hero {
+  margin-top: 20px;
+}
+.hero .container {
+  height: 350px;
+  border-radius: 10px;
+  background: url("img/Group 7.png") center/cover no-repeat;
+  display: flex;
+  justify-content: start;
+  align-items: center;
+}
+.hero .hero__box {
+  width: 450px;
+  margin-left: 80px;
+  color: white;
+}
+.hero .hero__box h1 {
+  font-size: 56px;
+  margin-bottom: 20px;
+}
+.hero .hero__box p {
+  line-height: 26px;
+  opacity: 0.9;
+}
+
+/* ================= STEPS ================= */
+.steps {
+  margin-top: 120px;
+}
+.steps .container {
+  background: #2C343E;
+  border-radius: 10px;
+  padding: 100px;
+  position: relative;
+}
+.steps__line {
+  position: absolute;
+  top: 80px;
+  left: 120px;
+  right: 120px;
+  height: 2px;
+  background: #FDD6BA;
+}
+.steps__row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 60px;
+}
+.steps .step {
+  width: 285px;
+  color: white;
+}
+.steps .step h2 {
+  font-size: 72px;
+  color: #FDD6BA;
+  margin-bottom: 20px;
+}
+.steps .step h3 {
+  font-size: 28px;
+  margin-bottom: 15px;
+}
+.steps .step p {
+  opacity: 0.8;
+  line-height: 24px;
+}
+
+/* ================= PLAN ================= */
+.plan {
+  margin-top: 120px;
+}
+.plan__row {
+  display: flex;
+  gap: 120px;
+}
+
+/* ================= SIDEBAR ================= */
+.sidebar {
+  width: 250px;
+}
+.sidebar ul {
+  list-style: none;
+}
+.sidebar li {
+  font-size: 18px;
+  margin-bottom: 25px;
+  color: #83888F;
+  cursor: pointer;
+}
+.sidebar li span {
+  margin-right: 10px;
+}
+.sidebar .active {
+  color: #0E8784;
+  font-weight: 700;
+}
+
+/* ================= QUESTIONS ================= */
+.questions {
+  width: 720px;
+}
+
+.question {
+  margin-bottom: 70px;
+}
+.question h2 {
+  font-size: 32px;
+  margin-bottom: 35px;
+}
+.question .cards {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+.question .card {
+  width: 228px;
+  height: 250px;
+  background: #F4F1EB;
+  border-radius: 8px;
+  padding: 30px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.question .card h4 {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+.question .card p {
+  font-size: 15px;
+  line-height: 24px;
+}
+.question .card:hover {
+  background: #FDD6BA;
+}
+.question .card.active {
+  background: #0E8784;
+  color: white;
+}
+.question .card.active p {
+  color: white;
+}
+
+/* ================= SUMMARY ================= */
+.summary {
+  background: #2C343E;
+  padding: 35px;
+  border-radius: 10px;
+  color: white;
+  margin-top: 40px;
+}
+.summary p {
+  font-size: 20px;
+  line-height: 32px;
+}
+.summary span {
+  color: #0E8784;
+  font-weight: 700;
+}
+
+/* ================= BUTTON ================= */
+.btn {
+  margin-top: 40px;
+  padding: 16px 40px;
+  border: none;
+  border-radius: 6px;
+  background: #0E8784;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.btn:hover {
+  background: #066b68;
+}
+
+/* ================= FOOTER ================= */
+.footer {
+  margin-top: 120px;
+  background: #2C343E;
+  padding: 40px 0;
+  color: white;
+}
+.footer__inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.footer .nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+  list-style: none;
+}/*# sourceMappingURL=create.css.map */

@@ -1,0 +1,307 @@
+/* ===============================
+   VARIABLES
+=================================*/
+
+$primary-color: #0E8784;
+$dark-bg: #2C343E;
+$text-dark: #333D4B;
+$text-light: #FEFCF7;
+$body-bg: #F2F2F2;
+
+$font-heading: "Fraunces", serif;
+$font-body: "Barlow", sans-serif;
+
+
+/* ===============================
+   GLOBAL RESET
+=================================*/
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: $body-bg;
+    font-family: $font-body;
+    color: $text-dark;
+}
+
+.container {
+    width: 76%;
+    margin: 0 auto;
+}
+
+
+/* ===============================
+   NAVIGATION
+=================================*/
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px 0;
+
+    &__list {
+        display: flex;
+        gap: 2.5rem;
+        list-style: none;
+
+        a {
+            text-decoration: none;
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            color: #83888F;
+            transition: .3s ease;
+
+            &:hover {
+                color: $text-dark;
+            }
+        }
+    }
+}
+
+
+/* ===============================
+   HERO SECTION
+=================================*/
+
+.main__section {
+    background: url("img/Bitmap.png") no-repeat center/cover;
+    padding: 120px 80px;
+    border-radius: 10px;
+    margin-bottom: 120px;
+    color: $text-light;
+
+    &__wrapper {
+        max-width: 500px;
+
+        &__title {
+            font-family: $font-heading;
+            font-size: 72px;
+            line-height: 72px;
+            font-weight: 900;
+            margin-bottom: 32px;
+        }
+
+        &__text {
+            font-size: 16px;
+            line-height: 26px;
+            opacity: 0.8;
+            margin-bottom: 40px;
+        }
+    }
+
+    &__btn {
+        display: inline-block;
+        background: $primary-color;
+        color: white;
+        padding: 16px 32px;
+        border-radius: 6px;
+        text-decoration: none;
+        font-weight: 700;
+        transition: .3s ease;
+
+        &:hover {
+            background: lighten($primary-color, 10%);
+        }
+    }
+}
+
+
+/* ===============================
+   COLLECTION SECTION
+=================================*/
+
+.hero {
+    text-align: center;
+    margin-bottom: 160px;
+
+    &__title {
+        font-family: $font-heading;
+        font-size: 150px;
+        color: #E2DEDB;
+        position: relative;
+        margin-bottom: 80px;
+    }
+
+    &__section__cards {
+        display: flex;
+        justify-content: space-between;
+        gap: 40px;
+    }
+
+    &__section__card {
+        text-align: center;
+        max-width: 250px;
+
+        img {
+            width: 150px;
+            margin-bottom: 40px;
+        }
+
+        .card__title {
+            font-family: $font-heading;
+            font-size: 24px;
+            margin-bottom: 16px;
+        }
+
+        .card__text {
+            font-size: 15px;
+            line-height: 25px;
+            color: #83888F;
+        }
+    }
+}
+
+
+/* ===============================
+   WHY CHOOSE US
+=================================*/
+
+.section {
+    background: $dark-bg;
+    padding: 100px 0 200px;
+    border-radius: 10px;
+    text-align: center;
+    color: $text-light;
+    margin-bottom: 200px;
+
+    &__title {
+        font-family: $font-heading;
+        font-size: 40px;
+        margin-bottom: 24px;
+    }
+
+    &__text {
+        max-width: 540px;
+        margin: 0 auto 80px;
+        line-height: 26px;
+        opacity: 0.8;
+    }
+
+    &__wrapper {
+        display: flex;
+        justify-content: center;
+        gap: 40px;
+
+        &__card {
+            background: $primary-color;
+            padding: 60px 40px;
+            border-radius: 8px;
+            width: 350px;
+            position: relative;
+            top: 100px;
+
+            img {
+                margin-bottom: 40px;
+            }
+
+            &__title {
+                font-family: $font-heading;
+                font-size: 24px;
+                margin-bottom: 24px;
+            }
+
+            &__text {
+                font-size: 15px;
+                line-height: 25px;
+            }
+        }
+    }
+}
+
+
+/* ===============================
+   HOW IT WORKS
+=================================*/
+
+.article__section {
+    margin-bottom: 200px;
+
+    &__title {
+        font-family: $font-heading;
+        font-size: 24px;
+        margin-bottom: 80px;
+    }
+}
+
+.article__wrapper {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+
+    &__card {
+        max-width: 285px;
+
+        span {
+            font-family: $font-heading;
+            font-size: 72px;
+            color: #FDD6BA;
+            display: block;
+            margin-bottom: 38px;
+        }
+
+        &__title {
+            font-family: $font-heading;
+            font-size: 32px;
+            margin-bottom: 24px;
+        }
+
+        &__text {
+            font-size: 15px;
+            line-height: 25px;
+            color: #83888F;
+        }
+    }
+}
+
+
+/* ===============================
+   FOOTER
+=================================*/
+
+footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: $dark-bg;
+    padding: 50px 0;
+    color: white;
+
+    .nav {
+        padding: 0;
+
+        &__list a {
+            color: #83888F;
+
+            &:hover {
+                color: white;
+            }
+        }
+    }
+}
+
+
+/* ===============================
+   RESPONSIVE
+=================================*/
+
+@media (max-width: 992px) {
+
+    .hero__section__cards,
+    .section__wrapper,
+    .article__wrapper {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .main__section__wrapper__title {
+        font-size: 48px;
+        line-height: 52px;
+    }
+
+}

@@ -1,0 +1,343 @@
+/* ================= VARIABLES ================= */
+
+$primary: #0E8784;
+$dark: #2C343E;
+$bg: #FEFCF7;
+$card: #F4F1EB;
+$peach: #FDD6BA;
+$text: #333D4B;
+
+$radius: 10px;
+$transition: 0.3s;
+
+
+
+/* ================= MIXINS ================= */
+
+@mixin flex($j: space-between, $a: center) {
+    display: flex;
+    justify-content: $j;
+    align-items: $a;
+}
+
+@mixin container {
+    width: 1280px;
+    margin: auto;
+}
+
+@mixin card {
+    width: 228px;
+    height: 250px;
+    background: $card;
+    border-radius: 8px;
+    padding: 30px;
+    cursor: pointer;
+    transition: $transition;
+}
+
+
+
+/* ================= GLOBAL ================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+    text-decoration: none;
+    list-style: none;
+}
+
+body {
+    background: $bg;
+    color: $text;
+}
+
+.container {
+    @include container;
+}
+
+
+
+/* ================= HEADER ================= */
+
+.header {
+
+    padding: 40px 0;
+
+    &__inner {
+        @include flex;
+    }
+
+    .nav {
+        @include flex;
+        gap: 30px;
+        list-style: none;
+        font-size: 12px;
+        letter-spacing: 1px;
+    }
+
+}
+
+
+
+/* ================= HERO ================= */
+
+.hero {
+
+    margin-top: 20px;
+
+    .container {
+        height: 350px;
+        border-radius: $radius;
+
+        background: url("img/Group\ 7.png") center/cover no-repeat;
+
+        @include flex(start, center);
+    }
+
+    .hero__box {
+
+        width: 450px;
+        margin-left: 80px;
+        color: white;
+
+        h1 {
+            font-size: 56px;
+            margin-bottom: 20px;
+        }
+
+        p {
+            line-height: 26px;
+            opacity: .9;
+        }
+
+    }
+
+}
+
+
+
+/* ================= STEPS ================= */
+
+.steps {
+
+    margin-top: 120px;
+
+    .container {
+        background: $dark;
+        border-radius: $radius;
+        padding: 100px;
+        position: relative;
+    }
+
+    &__line {
+
+        position: absolute;
+        top: 80px;
+        left: 120px;
+        right: 120px;
+        height: 2px;
+        background: $peach;
+
+    }
+
+    &__row {
+        @include flex;
+        margin-top: 60px;
+    }
+
+    .step {
+
+        width: 285px;
+        color: white;
+
+        h2 {
+            font-size: 72px;
+            color: $peach;
+            margin-bottom: 20px;
+        }
+
+        h3 {
+            font-size: 28px;
+            margin-bottom: 15px;
+        }
+
+        p {
+            opacity: .8;
+            line-height: 24px;
+        }
+
+    }
+
+}
+
+
+
+/* ================= PLAN ================= */
+
+.plan {
+
+    margin-top: 120px;
+
+    &__row {
+        display: flex;
+        gap: 120px;
+    }
+
+}
+
+
+
+/* ================= SIDEBAR ================= */
+
+.sidebar {
+
+    width: 250px;
+
+    ul {
+        list-style: none;
+    }
+
+    li {
+
+        font-size: 18px;
+        margin-bottom: 25px;
+        color: #83888F;
+        cursor: pointer;
+
+        span {
+            margin-right: 10px;
+        }
+
+    }
+
+    .active {
+        color: $primary;
+        font-weight: 700;
+    }
+
+}
+
+
+
+/* ================= QUESTIONS ================= */
+
+.questions {
+    width: 720px;
+}
+
+.question {
+
+    margin-bottom: 70px;
+
+    h2 {
+        font-size: 32px;
+        margin-bottom: 35px;
+    }
+
+    .cards {
+        @include flex;
+        gap: 20px;
+    }
+
+    .card {
+
+        @include card;
+
+        h4 {
+            font-size: 24px;
+            margin-bottom: 10px;
+        }
+
+        p {
+            font-size: 15px;
+            line-height: 24px;
+        }
+
+        &:hover {
+            background: $peach;
+        }
+
+        &.active {
+            background: $primary;
+            color: white;
+
+            p {
+                color: white;
+            }
+
+        }
+
+    }
+
+}
+
+
+
+/* ================= SUMMARY ================= */
+
+.summary {
+
+    background: $dark;
+    padding: 35px;
+    border-radius: $radius;
+    color: white;
+    margin-top: 40px;
+
+    p {
+        font-size: 20px;
+        line-height: 32px;
+    }
+
+    span {
+        color: $primary;
+        font-weight: 700;
+    }
+
+}
+
+
+
+/* ================= BUTTON ================= */
+
+.btn {
+
+    margin-top: 40px;
+    padding: 16px 40px;
+    border: none;
+    border-radius: 6px;
+    background: $primary;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: $transition;
+
+    &:hover {
+        background: #066b68;
+    }
+
+}
+
+
+
+/* ================= FOOTER ================= */
+
+.footer {
+
+    margin-top: 120px;
+    background: $dark;
+    padding: 40px 0;
+    color: white;
+
+    &__inner {
+        @include flex;
+    }
+
+    .nav {
+        @include flex;
+        gap: 30px;
+        list-style: none;
+    }
+
+}
